@@ -21,4 +21,4 @@ Git workflows, API interaction, and Markdown documentation
 
 ## Connect With Me
 - LinkedIn ::www.linkedin.com/in/amit-raturi-8823a2451
-- Email : 2601201026.krmu.edu.in
+- Email : 2601201026@krmu.edu.in
